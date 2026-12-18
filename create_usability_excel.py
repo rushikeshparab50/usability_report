@@ -705,19 +705,11 @@ def generate_report():
 
         "Element name",
 
-        "HTML tag",
-
-        "CSS selector",
-
-        "HTML element",
-
         "Description of the issue",
 
         "Related WCAG Guidelines",
 
         "Suggested improvement",
-
-        "Affected elements"
 
     ]
 
@@ -737,19 +729,11 @@ def generate_report():
 
             "Element name": "N/A",
 
-            "HTML tag": "N/A",
-
-            "CSS selector": "N/A",
-
-            "HTML element": "N/A",
-
             "Description of the issue": "No issues detected by automated checks.",
 
             "Related WCAG Guidelines": "WCAG",
 
             "Suggested improvement": "Perform manual accessibility testing.",
-
-            "Affected elements": 0
 
         }])
 
